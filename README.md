@@ -1,5 +1,10 @@
 # InterviewPrep AI — Smart Interview Preparation Platform
 
+
+Live Preview : https://interviewprep-ai-mocha.vercel.app/
+
+
+
 A modern, fully responsive, frontend-only React.js website for interview preparation — built with React Router, Framer Motion and React Icons.
 
 ## Getting started
